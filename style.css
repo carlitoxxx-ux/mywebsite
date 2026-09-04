@@ -1,3 +1,4 @@
+
 * {
   box-sizing: border-box;
 }
@@ -305,12 +306,6 @@ h2 {
     margin-left: 0;
   }
 
-  /*
-    Las columnas dejan de comportarse como
-    columnas y sus proyectos pasan a poder
-    ordenarse individualmente.
-  */
-
   .project-column,
   .fashion-column {
     display: contents;
@@ -369,6 +364,42 @@ h2 {
 
 
   /* ========================================= */
+  /* VÍDEOS DE CADA PROYECTO EN MÓVIL */
+  /* ========================================= */
+
+  .project-videos {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+
+  .project-video {
+    width: 100%;
+  }
+
+
+  /* ========================================= */
+  /* PÁGINAS DE PROYECTO — VÍDEOS EN COLUMNA */
+  /* ========================================= */
+
+  .project-page > div[style*="grid-template-columns"] {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 0px !important;
+    width: 100% !important;
+    margin-left: 0 !important;
+  }
+
+  .project-page > div[style*="grid-template-columns"] video {
+    display: block !important;
+    width: 100% !important;
+    height: auto !important;
+    transform: none !important;
+  }
+
+
+  /* ========================================= */
   /* FASHION */
   /* ========================================= */
 
@@ -388,3 +419,4 @@ h2 {
   }
 
 }
+
