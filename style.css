@@ -1,6 +1,7 @@
-
+```css
 * {
   box-sizing: border-box;
+  font-weight: 300 !important;
 }
 
 html,
@@ -11,8 +12,8 @@ body {
 
 body {
   background: #fff;
-  color: #171717;
-  font-family: "Helvetica Neue";
+  color: #000;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
   font-weight: 300;
 }
 
@@ -31,7 +32,7 @@ body {
 .brand-title {
   font-size: clamp(31px, 2.15vw, 42px);
   letter-spacing: -3px;
-  font-weight: 200;
+  font-weight: 300;
 }
 
 .brand-subtitle {
@@ -79,8 +80,8 @@ body {
 h1,
 h2 {
   margin: 0;
-  font-family: "Helvetica Neue";
-  font-weight: 200;
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  font-weight: 300;
   letter-spacing: -2px;
   line-height: .95;
 }
@@ -108,7 +109,7 @@ h2 {
 .project {
   display: block;
   width: 124px;
-  color: inherit;
+  color: #000;
   text-decoration: none;
   min-width: 0;
   margin-bottom: 30px;
@@ -126,7 +127,7 @@ h2 {
 .project span {
   display: block;
   margin-top: 16px;
-  color: #9b9b9b;
+  color: #000;
   font-size: 15px;
   line-height: 1.08;
   letter-spacing: -.65px;
@@ -137,7 +138,7 @@ h2 {
 }
 
 .project:hover span {
-  color: #555;
+  color: #000;
 }
 
 /* FASHION */
@@ -419,4 +420,138 @@ h2 {
   }
 
 }
+```
+/* FORZAR HELVETICA NEUE LIGHT EN TODA LA WEB */
 
+*,
+*::before,
+*::after {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-weight: 300 !important;
+  font-synthesis: none;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+/* CABECERA */
+
+.brand,
+.brand-title,
+.brand-subtitle {
+  font-weight: 300 !important;
+}
+
+/* TÍTULOS */
+
+.eyebrow,
+h1,
+h2,
+.music-heading,
+.fashion-heading,
+.fashion-title,
+.mobile-fashion-title {
+  font-weight: 300 !important;
+}
+
+/* TODOS LOS TEXTOS DE PROYECTOS */
+
+.project,
+.project span {
+  color: #000000 !important;
+  font-weight: 300 !important;
+}
+
+/* NEGRO TAMBIÉN AL PASAR EL RATÓN */
+
+.project:hover span {
+  color: #000000 !important;
+}
+/* TÍTULOS EXTRA FINOS */
+
+/* IGUALAR GROSOR DE TODA LA TIPOGRAFÍA */
+
+.brand-title,
+.brand-subtitle,
+.eyebrow,
+h1,
+h2,
+.music-heading,
+.fashion-heading,
+.fashion-title,
+.mobile-fashion-title {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-weight: 275 !important;
+  font-synthesis: none !important;
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+}/* ESPACIADO DE LETRAS — CABECERA */
+
+.brand-title {
+  letter-spacing: -1.5px !important;
+}
+
+.brand-subtitle {
+  letter-spacing: -0.3px !important;
+}.brand .brand-title {
+  letter-spacing: -1px !important;
+}
+
+.brand .brand-subtitle {
+  letter-spacing: -0.5px !important;
+}/* IGUALAR CABECERA A LOS NOMBRES DE PROYECTOS */
+
+.brand-title,
+.brand-subtitle {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
+  font-size: 20px !important;
+  font-weight: 500 !important;
+  letter-spacing: -.65px !important;
+  line-height: 1.00 !important;
+  color: #000000 !important;
+}
+/* CABECERA IGUAL QUE LOS NOMBRES DE PROYECTOS */
+
+.brand-title,
+.brand-subtitle {
+  font-size: 17px !important;
+  font-weight: 350 !important;
+  letter-spacing: -.65px !important;
+  line-height: 1.08 !important;
+  margin-top: 0;
+}
+
+/* MARGEN IZQUIERDO GENERAL */
+
+.site {
+  padding-left: 300px !important;
+}
+.brand {
+  margin-left: 280px !important;
+}
+/* MUSIC VIDEOS Y FASHION IGUAL QUE LOS NOMBRES DE PROYECTOS */
+
+.music-heading,
+.fashion-heading,
+.mobile-fashion-title,
+h1,
+h2 {
+  font-size: 17px !important;
+  font-weight: 400 !important;
+  letter-spacing: -.65px !important;
+  line-height: 1.08 !important;
+}
+
+/* CONTROL DEFINITIVO DEL GROSOR DE CABECERA */
+
+.site .brand .brand-title,
+.site .brand .brand-subtitle {
+  font-weight: 400 !important;
+  -webkit-text-stroke: 0 !important;
+  font-synthesis: none !important;
+}
+/* MARGEN IZQUIERDO DE LAS PÁGINAS DE PROYECTOS */
+
+.project-page {
+  padding-left: 150px;
+}
