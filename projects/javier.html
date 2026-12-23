@@ -1,3 +1,4 @@
+
 <!doctype html>
 <html lang="en">
 
@@ -6,53 +7,108 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Javier Guijarro — Carlo Marcenaro</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    .project-page {
+      padding-top: 100px !important;
+    }
+
+    .back-link {
+      display: block;
+      position: relative;
+      left: 0;
+      margin-left: 0 !important;
+      padding-left: 0 !important;
+      color: black !important;
+      text-decoration: none;
+    }
+
+    .project-page > h1 {
+      display: block !important;
+      width: 100vw !important;
+      position: relative;
+      left: 50%;
+      transform: translateX(-50%);
+      text-align: center !important;
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .project-page > h1:last-child {
+      margin-top: 0;
+      margin-bottom: 0;
+    }
+
+    .javier-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 400px);
+      justify-content: start;
+      gap: 0;
+      margin-top: 0;
+      margin-bottom: 0;
+      margin-left: -20px;
+    }
+
+    .javier-grid video {
+      width: 400px !important;
+      height: auto !important;
+    }
+
+    @media (max-width: 600px) {
+      .javier-grid {
+        grid-template-columns: repeat(3, 1fr);
+        margin-top: 50px;
+        margin-bottom: 80px;
+        margin-left: 0;
+      }
+
+      .javier-grid video {
+        width: 100% !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
   <main class="project-page">
 
-    <a href="../index.html" style="color: black !important; text-decoration: none;">
-      (go back)
-    </a>
+    <a class="back-link" href="../index.html">(go back)</a>
 
-    <h1>Javier Guijarro Fall/Winter 2026 Campaign </h1>
-    <div style="
-      display: grid;
-      grid-template-columns: repeat(3, 400px);
-      justify-content: start;
-      gap: 0;
-      margin-top: 00px;
-      margin-left: -20px;
-    ">
+    <h1>Javier Guijarro Fall/Winter 2026 Campaign</h1>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+    <div class="javier-grid">
+
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/1.mp4" type="video/mp4">
       </video>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/2.mp4" type="video/mp4">
       </video>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/3.mp4" type="video/mp4">
       </video>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/4.mp4" type="video/mp4">
       </video>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/5.mp4" type="video/mp4">
       </video>
 
-      <video autoplay muted loop playsinline style="width: 400px !important; height: auto !important;">
+      <video autoplay muted loop playsinline>
         <source src="../assets/javier-gif/6.mp4" type="video/mp4">
       </video>
 
-    </div> <h1> Photography by Brett Lloyd, Styled by Alba Melendo, produced by Annex </h1>
+    </div>
+
+    <h1>Photography by Brett Lloyd, Styled by Alba Melendo, produced by Annex</h1>
 
   </main>
 
 </body>
 </html>
+

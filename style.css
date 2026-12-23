@@ -1,4 +1,5 @@
-```css
+
+
 * {
   box-sizing: border-box;
   font-weight: 300 !important;
@@ -230,14 +231,9 @@ h2 {
   height: auto !important;
 }
 
-
-/* ========================================= */
 /* RESPONSIVE — MÓVIL */
-/* ========================================= */
 
 @media (max-width: 768px) {
-
-  /* ESPACIADO GENERAL */
 
   .site {
     padding: 18px 16px 30px;
@@ -246,9 +242,6 @@ h2 {
   .work {
     margin-top: 62px;
   }
-
-
-  /* CABECERA */
 
   .brand-title {
     font-size: 31px;
@@ -261,9 +254,6 @@ h2 {
     letter-spacing: -1.3px;
   }
 
-
-  /* TÍTULO MUSIC VIDEOS */
-
   .section-headings {
     display: block;
     margin-left: 0;
@@ -273,14 +263,9 @@ h2 {
     display: block;
   }
 
-  /* OCULTAMOS FASHION DE ARRIBA */
-
   .section-headings .fashion-heading {
     display: none;
   }
-
-
-  /* TEXTOS */
 
   .eyebrow {
     font-size: 17px;
@@ -294,11 +279,6 @@ h2 {
     letter-spacing: -2px;
     line-height: .95;
   }
-
-
-  /* ========================================= */
-  /* PROYECTOS */
-  /* ========================================= */
 
   .projects-layout {
     display: flex;
@@ -330,11 +310,6 @@ h2 {
     letter-spacing: -.65px;
   }
 
-
-  /* ========================================= */
-  /* ORDEN DE PROYECTOS EN MÓVIL */
-  /* ========================================= */
-
   .mobile-order-1 {
     order: 1;
   }
@@ -363,11 +338,6 @@ h2 {
     order: 7;
   }
 
-
-  /* ========================================= */
-  /* VÍDEOS DE CADA PROYECTO EN MÓVIL */
-  /* ========================================= */
-
   .project-videos {
     flex-direction: column;
     align-items: center;
@@ -378,18 +348,14 @@ h2 {
     width: 100%;
   }
 
-
-  /* ========================================= */
-  /* PÁGINAS DE PROYECTO — VÍDEOS EN COLUMNA */
-  /* ========================================= */
-
   .project-page > div[style*="grid-template-columns"] {
     display: flex !important;
     flex-direction: column !important;
-    align-items: flex-start !important;
+    align-items: center !important;
     gap: 0px !important;
     width: 100% !important;
-    margin-left: 0 !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
   }
 
   .project-page > div[style*="grid-template-columns"] video {
@@ -398,11 +364,6 @@ h2 {
     height: auto !important;
     transform: none !important;
   }
-
-
-  /* ========================================= */
-  /* FASHION */
-  /* ========================================= */
 
   .mobile-fashion-title {
     display: block;
@@ -418,10 +379,9 @@ h2 {
   .thumb-sara {
     order: 10;
   }
-
 }
-```
-/* FORZAR HELVETICA NEUE LIGHT EN TODA LA WEB */
+
+/* TIPOGRAFÍA GLOBAL */
 
 *,
 *::before,
@@ -453,7 +413,7 @@ h2,
   font-weight: 300 !important;
 }
 
-/* TODOS LOS TEXTOS DE PROYECTOS */
+/* TEXTOS DE PROYECTOS */
 
 .project,
 .project span {
@@ -461,14 +421,11 @@ h2,
   font-weight: 300 !important;
 }
 
-/* NEGRO TAMBIÉN AL PASAR EL RATÓN */
-
 .project:hover span {
   color: #000000 !important;
 }
-/* TÍTULOS EXTRA FINOS */
 
-/* IGUALAR GROSOR DE TODA LA TIPOGRAFÍA */
+/* IGUALAR GROSOR DE TIPOGRAFÍA */
 
 .brand-title,
 .brand-subtitle,
@@ -485,7 +442,8 @@ h2,
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
 }
-}/* ESPACIADO DE LETRAS — CABECERA */
+
+/* ESPACIADO DE LETRAS — CABECERA */
 
 .brand-title {
   letter-spacing: -1.5px !important;
@@ -493,43 +451,40 @@ h2,
 
 .brand-subtitle {
   letter-spacing: -0.3px !important;
-}.brand .brand-title {
+}
+
+.brand .brand-title {
   letter-spacing: -1px !important;
 }
 
 .brand .brand-subtitle {
   letter-spacing: -0.5px !important;
-}/* IGUALAR CABECERA A LOS NOMBRES DE PROYECTOS */
-
-.brand-title,
-.brand-subtitle {
-  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
-  font-size: 20px !important;
-  font-weight: 500 !important;
-  letter-spacing: -.65px !important;
-  line-height: 1.00 !important;
-  color: #000000 !important;
 }
+
 /* CABECERA IGUAL QUE LOS NOMBRES DE PROYECTOS */
 
 .brand-title,
 .brand-subtitle {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif !important;
   font-size: 17px !important;
   font-weight: 350 !important;
   letter-spacing: -.65px !important;
   line-height: 1.08 !important;
+  color: #000000 !important;
   margin-top: 0;
 }
 
-/* MARGEN IZQUIERDO GENERAL */
+/* MARGEN IZQUIERDO GENERAL — PORTADA */
 
 .site {
   padding-left: 400px !important;
 }
+
 .brand {
   margin-left: 380px !important;
 }
-/* MUSIC VIDEOS Y FASHION IGUAL QUE LOS NOMBRES DE PROYECTOS */
+
+/* MUSIC VIDEOS Y FASHION */
 
 .music-heading,
 .fashion-heading,
@@ -550,8 +505,185 @@ h2 {
   -webkit-text-stroke: 0 !important;
   font-synthesis: none !important;
 }
-/* MARGEN IZQUIERDO DE LAS PÁGINAS DE PROYECTOS */
+
+/* POSICIÓN DE MUSIC VIDEOS */
+
+.music-column {
+  position: relative;
+  top: -18px;
+}
+
+/* ========================================= */
+/* PÁGINAS DE PROYECTO — ESTILO COMPARTIDO */
+/* ========================================= */
 
 .project-page {
-  padding-left: 150px;
+  position: relative;
+  width: 100% !important;
+  max-width: none !important;
+  margin: 0 !important;
+  padding: 100px 0 120px !important;
+  box-sizing: border-box;
 }
+
+/* GO BACK — ARRIBA A LA IZQUIERDA */
+
+.project-page .back-link {
+  position: absolute !important;
+  top: 0 !important;
+  left: 20px !important;
+  margin: 0 !important;
+  padding: 0 !important;
+  display: block;
+  color: #000 !important;
+  text-decoration: none !important;
+  z-index: 10;
+}
+
+/* TÍTULOS CENTRADOS */
+
+.project-page > h1 {
+  display: block !important;
+  position: static !important;
+  transform: none !important;
+  width: 100% !important;
+  margin-left: 0 !important;
+  margin-right: 0 !important;
+  text-align: center !important;
+  box-sizing: border-box;
+}
+
+.project-page > h1:first-of-type {
+  margin-top: 0;
+  margin-bottom: 0px;
+}
+
+/* ÚLTIMO TÍTULO */
+
+.project-page > h1:last-child {
+  text-align: center !important;
+  width: 100% !important;
+  margin-top: 0 !important;
+}
+
+/* VÍDEOS — CENTRADO GENERAL */
+
+.project-page .project-videos {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  width: 100% !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+/* MANGO — TRES GIFS EN UNA FILA */
+
+.project-page .gif-row {
+  display: flex !important;
+  justify-content: center !important;
+  align-items: flex-start !important;
+  gap: 12px !important;
+  width: 1200px !important;
+  max-width: 95vw !important;
+  margin-left: auto !important;
+  margin-right: auto !important;
+}
+
+.project-page .gif-row video {
+  display: block !important;
+  flex: 1 1 0 !important;
+  min-width: 0 !important;
+  width: 0 !important;
+  height: auto !important;
+  object-fit: contain !important;
+}
+
+/* MAINLINE — GIFS CENTRADOS */
+
+.project-page .mainline-gifs {
+  display: grid !important;
+  grid-template-columns: repeat(3, 180px);
+  justify-content: center !important;
+  width: 100% !important;
+  margin: 30px auto 0 !important;
+}
+
+/* JAVIER — CUADRÍCULA CENTRADA */
+
+.project-page .javier-grid {
+  display: grid;
+  justify-content: center !important;
+  margin: 0 auto !important;
+}
+
+/* TODOS LOS VÍDEOS DE PROYECTO */
+
+.project-page video {
+  height: auto;
+}
+
+/* RESPONSIVE DE PÁGINAS DE PROYECTO */
+
+@media (max-width: 768px) {
+
+  .project-page {
+    width: 100% !important;
+    padding: 70px 16px 90px !important;
+  }
+
+  .project-page .back-link {
+    left: 16px !important;
+    top: 0 !important;
+  }
+
+  .project-page > h1 {
+    width: 100% !important;
+    text-align: center !important;
+  }
+
+  .project-page .project-videos {
+    flex-direction: column !important;
+    align-items: center !important;
+  }
+
+  .project-page .gif-row {
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    max-width: 100% !important;
+    gap: 20px !important;
+  }
+
+  .project-page .gif-row video {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .project-page .mainline-gifs {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+  }
+
+  .project-page .mainline-gifs video {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .project-page .javier-grid {
+    display: flex !important;
+    flex-direction: column !important;
+    align-items: center !important;
+    width: 100% !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  .project-page .javier-grid video {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+}
+

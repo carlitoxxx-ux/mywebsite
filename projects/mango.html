@@ -1,4 +1,5 @@
 
+
 <!doctype html>
 <html lang="en">
 <head>
@@ -6,20 +7,128 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Mango — Carlo Marcenaro</title>
   <link rel="stylesheet" href="../style.css">
+
+  <style>
+    .project-page {
+      position: relative;
+      width: 100%;
+      max-width: none !important;
+      margin: 0 !important;
+      padding: 100px 0 180px !important;
+      box-sizing: border-box;
+    }
+
+    .back-link {
+      position: absolute;
+      top: 0;
+      left: 0;
+      color: black !important;
+      text-decoration: none;
+    }
+
+    .project-page > h1 {
+      text-align: center;
+      width: 100%;
+    }
+
+    .project-video {
+      display: flex !important;
+      flex-direction: column;
+      align-items: center !important;
+      text-align: center;
+      width: 100%;
+      margin: 0 auto !important;
+      padding: 0 !important;
+      box-sizing: border-box;
+    }
+
+    .main-video {
+      display: block;
+      width: 800px;
+      max-width: 90vw;
+      height: auto;
+      margin: 0 auto !important;
+    }
+
+    .project-video h1 {
+      text-align: center;
+      width: 100%;
+    }
+
+    .down-arrow {
+      font-size: 32px;
+      font-weight: 500;
+      transform: scaleY(1.5);
+      margin: 35px 0 0;
+      line-height: 1;
+
+    }
+
+    .gif-row {
+      display: flex;
+      justify-content: center;
+      align-items: flex-start;
+      gap: 12px;
+      width: 800px;
+      max-width: 90vw;
+      margin: 0 auto !important;
+      margin-top: 400px !important;
+    }
+
+    .gif-row video {
+      flex: 1;
+      min-width: 0;
+      width: 0;
+      height: auto;
+    }
+
+    @media (max-width: 600px) {
+      .gif-row {
+        gap: 6px;
+        margin-top: 90px !important;
+      }
+
+      .project-page {
+        padding-bottom: 120px !important;
+      }
+    }
+  </style>
 </head>
 
 <body>
 
   <main class="project-page">
 
-    <a href="../index.html" style="color: black !important; text-decoration: none;">(go back)</a>
+    <a class="back-link" href="../index.html">(go back)</a>
 
-    <h1>Mango Man - NN</h1>
+    <h1>MANGO</h1>
 
     <div class="project-video">
-      <video controls style="width: 600px !important; height: auto !important;">
+
+      <video class="main-video" controls>
         <source src="../assets/mango-gif/mango.mp4" type="video/mp4">
       </video>
+
+      <h1>Justin Eric Martin for MANGO MAN</h1>
+
+      <div class="down-arrow">↓</div>
+
+      <div class="gif-row">
+
+        <video autoplay loop muted playsinline>
+          <source src="../assets/mango-gif/gif%201.mp4" type="video/mp4">
+        </video>
+
+        <video autoplay loop muted playsinline>
+          <source src="../assets/mango-gif/gif%202.mp4" type="video/mp4">
+        </video>
+
+        <video autoplay loop muted playsinline>
+          <source src="../assets/mango-gif/gif%203.mp4" type="video/mp4">
+        </video>
+
+      </div>
+
     </div>
 
   </main>
